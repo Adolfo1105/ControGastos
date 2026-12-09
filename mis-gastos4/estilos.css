@@ -1,0 +1,62 @@
+/* Regla para todos los elementos de la página */
+* {
+  box-sizing: border-box; /* El ancho incluye el relleno y el borde, así nada se desborda */
+}
+
+/* Cuerpo de la página */
+body {
+  font-family: sans-serif; /* Letra sin serifas, fácil de leer en el celular */
+  max-width: 420px;        /* En pantallas grandes no se estira más que esto */
+  margin: 0 auto;          /* Sin margen arriba y abajo, y centrado a los costados */
+  padding: 16px;           /* Espacio entre el contenido y el borde de la pantalla */
+  background: #f1f5f4;     /* Color de fondo gris verdoso claro */
+}
+
+/* Encabezado con el título y el total */
+header {
+  background: #0f766e; /* Fondo verde oscuro */
+  color: white;        /* Texto blanco */
+  text-align: center;  /* Centra el texto */
+  padding: 4px;        /* Espacio interior */
+  border-radius: 12px; /* Esquinas redondeadas */
+  margin-bottom: 12px; /* Separa el encabezado de lo que sigue */
+}
+
+/* Cada bloque: formulario e historial */
+section {
+  background: white;   /* Fondo blanco, como una tarjeta */
+  padding: 4px 16px;   /* 4px arriba y abajo, 16px a los costados */
+  border-radius: 12px; /* Esquinas redondeadas */
+  margin-bottom: 12px; /* Separa una tarjeta de la otra */
+}
+
+/* Campos, listas desplegables y botón del formulario y del filtro */
+input, select, form button {
+  width: 100%;               /* Ocupan todo el ancho disponible */
+  padding: 10px;             /* Los hace más grandes y cómodos para tocar */
+  margin-bottom: 8px;        /* Separa un campo del siguiente */
+  font-size: 16px;           /* Con 16px el iPhone no hace zoom al tocar el campo */
+  border: 1px solid #cbd5e1; /* Borde fino gris */
+  border-radius: 8px;        /* Esquinas redondeadas */
+}
+
+/* Botón "Agregar" */
+form button {
+  background: #0f766e; /* Fondo verde */
+  color: white;        /* Texto blanco */
+}
+
+/* Lista de gastos */
+ul {
+  list-style: none; /* Quita los puntos de la lista */
+  padding: 0;       /* Quita la sangría que trae por defecto */
+}
+
+/* Cada gasto de la lista */
+li {
+  display: flex;                  /* Pone el texto y el botón en la misma fila */
+  justify-content: space-between; /* Texto a la izquierda y botón a la derecha */
+  align-items: center;            /* Los alinea verticalmente al centro */
+  padding: 10px 0;                /* Espacio arriba y abajo de cada gasto */
+  border-bottom: 1px solid #e5e7eb; /* Línea que separa un gasto del siguiente */
+}
